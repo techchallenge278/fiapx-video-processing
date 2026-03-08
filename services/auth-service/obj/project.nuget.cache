@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "qGN4oXE9I0Y=",
+  "success": true,
+  "projectFilePath": "D:\\Projetos\\fiapx-video-processing\\services\\auth-service\\auth-service.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\amand\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.12\\microsoft.aspnetcore.openapi.9.0.12.nupkg.sha512",
+    "C:\\Users\\amand\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
